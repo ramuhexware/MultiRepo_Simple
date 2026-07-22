@@ -1,3 +1,9 @@
 [submodule "loan-frontend"]
 	path = loan-frontend
 	url = https://github.com/ramuhexware/loan-frontend.git
+[submodule "credit-evaluation-service"]
+	path = credit-evaluation-service
+	url = https://github.com/ramuhexware/credit-evaluation-service.git
+[submodule "loan-backend-service"]
+	path = loan-backend-service
+	url = https://github.com/ramuhexware/loan-backend-service.git
