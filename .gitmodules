@@ -1,0 +1,3 @@
+[submodule "loan-frontend"]
+	path = loan-frontend
+	url = https://github.com/ramuhexware/loan-frontend.git
